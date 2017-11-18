@@ -11,7 +11,8 @@ Este projeto consiste em um dispositivo embarcado que adquire diversos sinais de
 
 A tabela a seguir ilustra um changelog das seguintes versões até o momento feitas da bengalas e seus features. As versões **HuriCane** são aquelas baseadas em Shield de Arduino, e fabricadas com base nas Shields.
 
-###Versões de Hardware HurriCane ( Shield de Arduino)
+###Versões de Hardware HurriCane (Shield de Arduino)
+
 | Versão  | Changelog and Features |
 | ------------- | ------------- |
 | **HurriCane V1.0**   | First Version 🥇 !!<br>**Supported Features:**<br>-IMU (Accelerometer Only > MPU6050 )<br>- SDCard<br>- FSR|
