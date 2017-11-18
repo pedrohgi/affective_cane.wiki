@@ -13,9 +13,9 @@ A tabela a seguir ilustra um changelog das seguintes versões até o momento fei
 
 | Versão  | Changelog and Features |
 | ------------- | ------------- |
-| **HurriCane V1.0**   | First Version 🥇 !!<br>**Supported Features:**<br>- IMU (Accelerometer Only > MPU6050 )<br>- SDCard<br>- FSR|
-| **HurriCane V2.0**  | Removed support to SD Card. Added Support to: <br>-OLED Display (SSD1303)<br>-Bluetooth (HC05)  |
-| **HurriCane V3.0**  | Added Support to: <br> Ultrassonic Distance Sensor <br>|
+| **HurriCane V1.0**   | First Version 🥇 !!<br>**Supported Features:**<br>-IMU (Accelerometer Only > MPU6050 )<br>- SDCard<br>- FSR|
+| **HurriCane V2.0**  | Removed support to SD Card. Added Support to: <br>-OLED Display (SSD1303)<br>-Bluetooth (HC05)<br>-Real Time Clock|
+| **HurriCane V3.0** <br>_CurrentVersion_ | Added Support to: <br>-Ultrassonic Distance Sensor<br>-Hand Thermistor<br>-Temperature and Humidity Sensor (DTH22)<br>-LDR|
 
 
 
