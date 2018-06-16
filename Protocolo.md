@@ -12,7 +12,7 @@ Anteriormente o cada sinal tinha uma quantidade de bits específicas,mas agora o
  3.2 Byte de sinal igual a dois
 <p align="justify">>Quando o byte de sinal é igual a dois é referente ao sensor de Temperatura da mão</p>
  3.3 Byte de sinal igual a três
-<p align="justify">>Quando o byte de sinal é igual a três é referente ao sensor de HRV</p>
+<p align="justify">>Quando o byte de sinal é igual a três é referente ao sensor GSR</p>
 3.4 Byte de sinal igual quatro
 <p align="justify">>Quando o byte de sinal é igual a quatro é referente ao sensor de Temperatura ambiente</p>
  3.5 Byte de sinal igual a cinco
