@@ -7,7 +7,7 @@
 #3.0 Bit de Sinal
 Anteriormente o cada sinal tinha uma quantidade de bits específicas,mas agora os bytes possuem uma quantidade de bits correspondente ao que for recebido pela porta serial, ou seja, todas os números recebidos pelo após o byte de sinal são bytes de magnitude e o Protocolo consegue reconhecer quantidades de números digitados diferentes.
 
-3.1 Byte de sinal igual a um
+ 3.1 Byte de sinal igual a um
 <p align="justify">Quando o byte de sinal é igual a um é referente ao sensor de batimento cardíaco</p>
  3.2 Byte de sinal igual a dois
 <p align="justify">>Quando o byte de sinal é igual a dois é referente ao sensor de Temperatura da mão</p>
